@@ -7,7 +7,7 @@ export const siteConfig = {
   ownerName: "Nick Hindley",
   tagline: "Licensed. Direct. No Runaround.",
   phone: "+1-805-712-0234" as string | null,
-  phoneDisplay: "+1-805-712-0234" as string | null,
+  phoneDisplay: "(805) 712-0234" as string | null,
   email: "nick@hindleyelectric.com" as string | null,
   address: null as string | null, // street address, if a physical office exists
   city: null as string | null,
