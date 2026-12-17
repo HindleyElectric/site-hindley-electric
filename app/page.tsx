@@ -9,9 +9,9 @@ import CtaBand from "@/components/home/CtaBand";
 export const metadata: Metadata = {
   // `absolute`: the layout's title template does not apply to its own segment's page,
   // so without it the home tab read only "Licensed Electrician".
-  title: { absolute: "Hindley Electric | Licensed Electrician" },
+  title: { absolute: "Electrician in Paso Robles, CA | Hindley Electric" },
   description:
-    "Hindley Electric — licensed residential, commercial, and industrial electrical work. Panels, EV chargers, lighting, outlets, ceiling fans, solar repair, low-voltage & data, new construction, and remodel wiring.",
+    "Hindley Electric is a licensed electrician in Paso Robles serving Atascadero, Templeton and all of SLO County: panel upgrades, EV chargers, lighting, outlets, solar repair, remodels and new construction. Call (805) 712-0234. CA Lic. #1161865.",
 };
 
 export default function HomePage() {

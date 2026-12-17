@@ -21,16 +21,16 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ground via-ground/40 to-ground/70" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6">
-        <motion.p
+        <motion.h1
           initial={reduced ? undefined : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="font-display text-xs uppercase tracking-[0.4em] text-red"
         >
-          {siteConfig.businessName} — Residential, Commercial &amp; Industrial
-        </motion.p>
+          Paso Robles Electrician — Residential, Commercial &amp; Industrial
+        </motion.h1>
 
-        <motion.h1
+        <motion.p
           initial={reduced ? undefined : { opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
@@ -41,7 +41,7 @@ export default function Hero() {
           Direct.
           <br />
           <span className="text-red">No Runaround.</span>
-        </motion.h1>
+        </motion.p>
 
         <motion.p
           initial={reduced ? undefined : { opacity: 0, y: 16 }}
@@ -49,7 +49,7 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.25 }}
           className="mt-6 max-w-xl text-lg text-bone/80"
         >
-          Nick Hindley — 20+ years in the electrical trade, now running his own shop.
+          Nick Hindley — 20+ years in the electrical trade, now running his own shop in Paso Robles.
           Residential, commercial, industrial, solar repair, low-voltage &amp; data —
           no job too small or too big. One licensed electrician, every job.
         </motion.p>
