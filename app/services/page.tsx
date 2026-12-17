@@ -8,7 +8,7 @@ import { services } from "@/lib/services";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Electrical services from Hindley Electric: panel replacement, EV charger install, lighting, ceiling fans, outlets, remodel wiring, solar repair, smart home & low-voltage wiring, and new construction.",
+    "Electrical services in Paso Robles and San Luis Obispo County from Hindley Electric: panel replacement, EV charger installation, lighting, ceiling fans, outlets, remodel wiring, solar repair, smart home & low-voltage wiring, and new construction.",
 };
 
 export default function ServicesPage() {

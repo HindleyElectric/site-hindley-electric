@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import OwnerPhoto from "@/components/ui/OwnerPhoto";
 import { Reveal, RevealStagger } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { Button } from "@/components/ui/Button";
@@ -64,11 +65,7 @@ export default function AboutPage() {
             </div>
           </Reveal>
           <Reveal delay={0.1}>
-            <div className="flex aspect-square items-center justify-center border border-bone/10 bg-surface">
-              <span className="px-8 text-center font-display text-xs uppercase tracking-[0.3em] text-muted">
-                [Confirm — owner headshot]
-              </span>
-            </div>
+            <OwnerPhoto aspect="aspect-square" tone="surface" />
           </Reveal>
         </div>
 

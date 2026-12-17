@@ -10,14 +10,34 @@ export const siteConfig = {
   phoneDisplay: "(805) 712-0234" as string | null,
   email: "nick@hindleyelectric.com" as string | null,
   address: null as string | null, // street address, if a physical office exists
-  city: null as string | null,
-  state: null as string | null,
-  zip: null as string | null,
-  serviceArea: "Serving the entire Central Coast — and anywhere else needed.",
+  city: "Paso Robles" as string | null,
+  state: "CA" as string | null,
+  zip: "93446" as string | null,
+  // Home base is Paso Robles (owner's business address, 5380 Gunsmoke Rd — not published:
+  // service-area business). Only the city goes into copy and schema.
+  homeCity: "Paso Robles",
+  serviceArea:
+    "Based in Paso Robles, serving all of San Luis Obispo County and the Central Coast — and anywhere else needed.",
+  // Towns named in schema (areaServed) and the footer. Keep in step with the Google Business Profile.
+  serviceTowns: [
+    "Paso Robles",
+    "Atascadero",
+    "Templeton",
+    "San Miguel",
+    "Shandon",
+    "Creston",
+    "Santa Margarita",
+    "San Luis Obispo",
+    "Morro Bay",
+    "Cambria",
+  ],
   hours: "Mon–Fri, 7am–3:30pm — open 24/7 for emergency calls",
   licenseLine: "Licensed, bonded & insured — license # 1161865",
   yearsExperience: 20,
   yearsAsPartner: 5,
+  // Real headshot of Nick, e.g. "/brand/nick-hindley.jpg" in public/. Until set, the
+  // About page and home teaser show the logo with his name and license instead of a placeholder.
+  ownerPhoto: null as string | null,
   // The domain the business owns; hindleyelectric.com redirects here (verified 2026-11-17).
   siteUrl: "https://www.hindleyelectric.com",
 } as const;
@@ -99,6 +119,10 @@ export async function trackLeadConversion(lead: { email: string; phone: string }
 
 export function telHref(): string | null {
   return siteConfig.phone ? `tel:${siteConfig.phone.replace(/[^\d+]/g, "")}` : null;
+}
+
+export function smsHref(): string | null {
+  return siteConfig.phone ? `sms:${siteConfig.phone.replace(/[^\d+]/g, "")}` : null;
 }
 
 export function mailtoHref(): string | null {

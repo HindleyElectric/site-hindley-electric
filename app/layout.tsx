@@ -7,6 +7,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import LoadingScreen from "@/components/loading/LoadingScreen";
 import { INTRO_SEEN_SCRIPT } from "@/lib/intro";
 import ChatWidget from "@/components/chat/ChatWidget";
+import MobileCallBar from "@/components/layout/MobileCallBar";
 import { siteConfig } from "@/lib/site-config";
 import "./globals.css";
 
@@ -32,13 +33,13 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: `${siteConfig.businessName} | Licensed Electrician`,
+    default: `Electrician in Paso Robles, CA | ${siteConfig.businessName}`,
     template: `%s | ${siteConfig.businessName}`,
   },
   description:
-    "Hindley Electric — licensed residential, commercial, and industrial electrical work from Nick Hindley, 20+ years in the trade. Panels, EV chargers, lighting, outlets, solar repair, low-voltage & data, and more.",
+    "Licensed Paso Robles electrician Nick Hindley, 20+ years in the trade. Panel upgrades, EV chargers, lighting, repairs and new construction across San Luis Obispo County. CA Lic. #1161865.",
   openGraph: {
-    title: `${siteConfig.businessName} | Licensed Electrician`,
+    title: `Electrician in Paso Robles, CA | ${siteConfig.businessName}`,
     description:
       "Licensed, direct, no runaround. Nick Hindley brings 20+ years of hands-on electrical experience to every job.",
     url: siteConfig.siteUrl,
@@ -61,7 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             its overlay so later pages show straight away (components/loading/LoadingScreen.tsx). */}
         <script dangerouslySetInnerHTML={{ __html: INTRO_SEEN_SCRIPT }} />
       </head>
-      <body className="min-h-screen bg-ground font-sans text-bone antialiased">
+      <body className="min-h-screen bg-ground pb-16 font-sans text-bone antialiased md:pb-0">
         <noscript>
           <iframe
             src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
@@ -76,6 +77,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <Footer />
         <ChatWidget />
+        <MobileCallBar />
         <Script id="google-tag-manager" strategy="afterInteractive">
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],

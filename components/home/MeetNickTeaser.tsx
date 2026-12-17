@@ -1,4 +1,5 @@
 import Image from "next/image";
+import OwnerPhoto from "@/components/ui/OwnerPhoto";
 import Link from "next/link";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionLabel } from "@/components/ui/SectionLabel";
@@ -35,11 +36,7 @@ export default function MeetNickTeaser() {
           </Link>
         </Reveal>
         <Reveal delay={0.1}>
-          <div className="flex aspect-[4/5] items-center justify-center border border-bone/10 bg-ground">
-            <span className="px-8 text-center font-display text-xs uppercase tracking-[0.3em] text-muted">
-              [Confirm — owner headshot]
-            </span>
-          </div>
+          <OwnerPhoto aspect="aspect-[4/5]" tone="ground" />
         </Reveal>
       </div>
     </section>

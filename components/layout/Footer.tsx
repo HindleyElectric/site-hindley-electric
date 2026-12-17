@@ -24,7 +24,7 @@ export default function Footer() {
             </span>
           </div>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
-            {siteConfig.licenseLine}. {siteConfig.serviceArea}.
+            {siteConfig.licenseLine}. {siteConfig.serviceArea}
           </p>
         </div>
 
